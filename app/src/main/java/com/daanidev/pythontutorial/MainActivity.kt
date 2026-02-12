@@ -32,6 +32,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.chaquo.python.Python
 import com.chaquo.python.android.AndroidPlatform
+import com.daanidev.pythontutorial.ui.screens.ImageFilterScreen
 import com.daanidev.pythontutorial.ui.theme.PythonTutorialTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -46,7 +47,8 @@ class MainActivity : ComponentActivity() {
         setContent {
             PythonTutorialTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    GraphContainer(modifier = Modifier.padding(innerPadding))
+                   // GraphContainer(modifier = Modifier.padding(innerPadding))
+                    ImageFilterScreen(modifier = Modifier.padding(innerPadding))
                 }
             }
         }

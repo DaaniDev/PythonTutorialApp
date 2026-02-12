@@ -48,6 +48,7 @@ android {
             pip{
                 install("numpy")
                 install("matplotlib")
+                install("pillow")
             }
         }
     }
